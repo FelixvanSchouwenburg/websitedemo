@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Felix van Schouwenburg</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark"><img src="foto felix.jpeg" alt="Felix van Schouwenburg"></span>
+          <div>
+            <p class="eyebrow"></p>
+            <h1>Felix van Schouwenburg</h1>
+          </div>
+        </div>
+        <nav class="site-nav">
+          <a href="#about">About</a>
+          <a href="#blog">Blog</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <!--Home-->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Rotterdam Mainport Institute • Student</p>
+            <h2>Marine technology and Naval architecture</h2>
+            <p>
+              And how I contribute
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn primary">Get in touch</a>
+              <a href="#work" class="btn secondary">View portfolio</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <div class="media-card">
+              <div class="Banner-Picture"><img src="foto felix.jpeg" alt="Felix van Schouwenburg in a professional portrait headshot with a calm expression and a neutral background"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats section -->
+      <section class="stats container">
+        <div class="stat">
+          <span>1.5</span>
+          <p>Years experience</p>
+        </div>
+        <div class="stat">
+          <span>5+</span>
+          <p>Projects delivered</p>
+        </div>
+        <div class="stat">
+          <span>7+</span>
+          <p>Years sailing</p>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section class="section about container" id="about">
+        <div class="section-intro about-intro">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2>Passion for the waters</h2>
+
+            <!--hier zit de about me section-->
+            <p>
+              My name is Felix van Schouwenburg. <br/>
+              I am a student at the Rotterdam Mainport Institute, specializing in
+              Marine Technology and Naval Architecture. <br/>
+              My passion for the sea and sailing
+              drives my dedication to designing innovative solutions for maritime
+              challenges.
+              <br/> <br/>
+
+              I have a strong interest in Physics, which is why I first started studying Applied Physics at The Hague University of Applied Sciences. After about half a year, I realized that this was not what I really wanted to do. <br/>
+              While looking through different possibilities for a new study, nothing really spoke to me. Until I came across Marine Technology and Naval Architecture. 
+              <br/> <br/>
+
+              I found it appealing because I always wanted to make my own sailboat, and this study would give me the knwoledge to do so and I would still be learning physics. 
+              <br/> <br/>
+
+              As of right now, I am in my first year of the study and I am really enjoying it. I am looking forward to the next years of this study and I hope to learn a lot about the maritime world. <br/> <br/> <br/> <br/>
+            </p>
+          </div>
+
+          <!-- GIF -->
+          <div class="about-gif">
+            <div class="gif-card">
+              <img src="Eerste boot.gif" alt="First ever boat" style="height: 600px;">
+              First ever boat I made
+            </div>
+          </div>
+        </div>
+
+        <!-- About features -->
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              As a person, I am curious, creative, and always eager to learn. I enjoy working in teams and collaborating with others to achieve common goals. I am also a problem-solver and I like to think outside the box to find innovative solutions. 
+              <br/>
+              I value good communication and honesty, when you think something is not right, I would like to hear it. I am always open to feedback and I am willing to learn from my mistakes.
+              Which is why I myself will also be honest and give feedback to others when I think something is not right. This way we all help eachother to become better.
+              <br/> <br/>
+            </p>
+            <p>
+              When brainstorming in a team, I'm always open to ideas and also like to share my own. I believe that the best ideas come from good teamwork and research.
+              It is important that I know what I'm working with so I know what is possible and what is not.
+              <br/> <br/>
+              I think it is important to ask the client what they want and need, so I can find a way to make that happen. I also like to ask the client what they think of the design, so I can improve it and make it better.
+            </p>
+          </div>
+          <div class="about-features">
+            <div class="feature">
+              <h3>Strategy</h3>
+              <p>
+                Research-driven ideas based on a deep understanding of the audience and the market.
+              </p>
+            </div>
+            <div class="feature">
+              <h3>Design</h3>
+              <p>
+                thoughtful design process coherent with the customer's needs.
+              </p>
+            </div>
+            <div class="feature">
+              <h3>Growth</h3>
+              <p>
+                Learning more and more about the maritime world and how to make a difference in it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog section -->
+      <section class="section blog container" id="blog">
+        <div class="section-intro">
+          <p class="eyebrow">Blog</p>
+          <h2>Latest insights from the waters</h2>
+          <p>Read my latest updates on sailing, ship design, and student life in marine technology.</p>
+        </div>
+
+        <!-- Blog controls -->
+        <div class="blog-controls">
+          <label>
+            Sort
+            <select id="blogSort">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </label>
+          <label>
+            Filter
+            <select id="blogFilter">
+              <option value="all">All tags</option>
+              <option value="Sailing">Sailing</option>
+              <option value="Study">Study</option>
+              <option value="Project">Project</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="blog-grid">
+
+          <!-- posts -->
+           <!-- 28 juni 26 -->
+          <article class="blog-card" data-date="2026-06-28" data-tag="Sailing">
+            <div class="card-tag">Sailing</div>
+            <time class="blog-date" datetime="2026-06-28">June 28, 2026</time>
+            <h3>How I prepare for a summer as harbour master</h3>
+            <div class="card-content">
+              <p>This summer, I will be working as harbour master at Jachtclub Scheveningen. I will be responsible for the safety and security of the harbour, as well as the maintenance of the harbour facilities. I will also be responsible for the organisation of events and activities in the harbour. <br/>
+                I am looking forward to this summer and I hope to learn a lot about the maritime world.</p>
+            </div>
+            <button class="card-toggle" type="button">Read more</button>
+          </article>
+
+          <!-- 3 juli 26 -->
+          <article class="blog-card" data-date="2026-07-3" data-tag="Study">
+            <div class="card-tag">Study</div>
+            <time class="blog-date" datetime="2026-07-3">July 3, 2026</time>
+            <h3>Studying for the final exams</h3>
+            <div class="card-content">
+              <p>As summer is around the corner, my first year at marine technology is coming to an end. But first I need to study for the final exams.
+                But afterwards I can enjoy 3 weeks on vacation with friends, and keep working as harbour master!
+              </p>
+            </div>
+            <button class="card-toggle" type="button">Read more</button>
+          </article>
+
+        </div>
+        <button id="blogToggleMore" class="btn secondary small" type="button" hidden>Show more posts</button>
+      </section>
+
+      <!-- Work section -->
+      <section class="section work container" id="work">
+        <div class="section-intro">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Selected work and case studies</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-tag">Design</div>
+            <h3>Project Droomschip</h3>
+            <p> My first ever project at school. We had to design a yacht for a given client. The client had certain requirements for the yacht which we had to meet. <br/> <br/> 
+                Learning how to work with clients with specific needs is very valuable.</p>
+
+          </article>
+          <article class="card">
+            <div class="card-tag">Design</div>
+            <h3>Project zilvervloot</h3>
+            <p>
+              Designing a fleet to sail a certain tradingroute with specific cargo.
+              <br/> <br/>
+              Learning how to design a fleet of ships for a specific purpose with given constraints. Figuring out how to make a calculation model to calculate the optimal fleet for a given tradingroute.
+            </p>
+          </article>
+          <article class="card">
+            <div class="card-tag">Development</div>
+            <h3>Project Schip van de toekomst</h3>
+            <p>
+              Designing A ferry, with given drivers for the design like cost-aware, maintainability driven or diesel-optimalised while also dealing with environmental constraints. <br/> <br/> 
+              Learning to make choices based on given drivers. <br/> <br/>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section class="section contact container" id="contact">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let's work together</h2>
+            <p>
+              <a href="https://www.linkedin.com/in/felix-van-schouwenburg-4587893aa/?skipRedirect=true"> - LinkedIn</a>
+              <br/> <br/>
+              <a href="https://www.instagram.com/felix_vans_/"> - Instagram</a>
+            </p>
+          </div>
+          <a href="mailto:felixvanschouwenburg@xs4all.nl" class="btn primary large">Email me</a>
+        </div>
+      </section>
+    </main>
+
+
+    <script>
+      const blogGrid = document.querySelector('.blog-grid');
+      const blogSort = document.getElementById('blogSort');
+      const blogFilter = document.getElementById('blogFilter');
+      const blogToggle = document.getElementById('blogToggleMore');
+      let showAllPosts = false;
+
+      function updateBlogOrder() {
+        const cards = Array.from(blogGrid.querySelectorAll('.blog-card'));
+        const filterValue = blogFilter.value;
+
+        cards.sort((a, b) => {
+          const dateA = new Date(a.dataset.date);
+          const dateB = new Date(b.dataset.date);
+          return blogSort.value === 'oldest' ? dateA - dateB : dateB - dateA;
+        });
+
+        const visibleCards = cards.filter(card => filterValue === 'all' || card.dataset.tag === filterValue);
+
+        visibleCards.forEach((card, index) => {
+          const shouldHide = !showAllPosts && index >= 3;
+          card.hidden = shouldHide;
+          blogGrid.appendChild(card);
+        });
+
+        cards.forEach(card => {
+          if (!visibleCards.includes(card)) {
+            card.hidden = true;
+            blogGrid.appendChild(card);
+          }
+        });
+
+        if (blogToggle) {
+          const hasMore = visibleCards.length > 3;
+          blogToggle.hidden = !hasMore;
+          blogToggle.style.display = hasMore ? 'block' : 'none';
+          blogToggle.textContent = showAllPosts ? 'Show less posts' : 'Show more posts';
+        }
+      }
+
+      if (blogToggle) {
+        blogToggle.addEventListener('click', () => {
+          showAllPosts = !showAllPosts;
+          updateBlogOrder();
+        });
+      }
+
+      function initBlogCards() {
+        const cards = document.querySelectorAll('.blog-card');
+
+        cards.forEach(card => {
+          const content = card.querySelector('.card-content');
+          const toggle = card.querySelector('.card-toggle');
+
+          if (!content || !toggle) return;
+
+          const maxCollapsedHeight = 140;
+          if (content.scrollHeight <= maxCollapsedHeight) {
+            toggle.hidden = true;
+            return;
+          }
+
+          content.style.setProperty('--collapsed-height', `${maxCollapsedHeight}px`);
+          card.classList.add('collapsed');
+
+          toggle.addEventListener('click', () => {
+            const expanded = card.classList.toggle('expanded');
+            card.classList.toggle('collapsed', !expanded);
+            toggle.textContent = expanded ? 'Show less' : 'Read more';
+          });
+        });
+      }
+
+      blogSort.addEventListener('change', updateBlogOrder);
+      blogFilter.addEventListener('change', updateBlogOrder);
+      updateBlogOrder();
+      initBlogCards();
+    </script>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Felix van Schouwenburg</p>
+        <div class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
